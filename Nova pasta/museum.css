@@ -13,6 +13,18 @@ body{
     font-size: xx-large;
     padding: 33px;
 }
+.title{
+    text-align: center;
+    font-size: xx-large;
+    padding: 33px;
+}
+.description{
+    text-align: center;
+    font-size: medium;
+    padding: 33px;
+    margin-left: 300px;
+    margin-right: 300px;
+}
 .fotos{
     width: 332px;
     height: 332px;
